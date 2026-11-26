@@ -31,25 +31,12 @@ class ExperienceEntry:
 
 EXPERIENCE: tuple[ExperienceEntry, ...] = (
     ExperienceEntry(
-        role="Independent Contractor",
-        org="TMG EnviroTech Systems",
-        dates="Mar 2024 – Present",
-        location="Remote",
-        bullets=(
-            "Designed and deployed a computer vision system identifying and "
-            "correcting waste-sorting errors, recovering $150K/month in missorted "
-            "medical waste",
-            "Enforce HIPAA compliance, least-privilege access controls, and secure "
-            "data pipelines",
-        ),
-    ),
-    ExperienceEntry(
         role="Operations Manager",
         org="Schupan",
-        dates="Mar 2024 – Present",
+        dates="Mar 2025 – Present",
         location="Field-based · Wixom, MI",
         bullets=(
-            "Sole on-site representative for a portfolio of recycling and "
+            "On-site representative for a portfolio of recycling and "
             "sustainability clients; oversee materials-handling procedures and "
             "logistics, and resolve equipment and operational issues in real time "
             "to meet service commitments regardless of site conditions",
@@ -62,6 +49,19 @@ EXPERIENCE: tuple[ExperienceEntry, ...] = (
             "Lead the company's first international expansion, into Canada, in 2026",
         ),
     ),
+    ExperienceEntry(
+            role="Independent Contractor",
+            org="TMG EnviroTech Systems",
+            dates="Mar 2024 – Present",
+            location="Remote",
+            bullets=(
+                "Designed and deployed a computer vision system identifying and "
+                "correcting waste-sorting errors, recovering $150K/month in missorted "
+                "medical waste",
+                "Enforce HIPAA compliance, least-privilege access controls, and secure "
+                "data pipelines",
+            ),
+        ),
     ExperienceEntry(
         role="Independent Contractor",
         org="DataAnnotation.tech",
