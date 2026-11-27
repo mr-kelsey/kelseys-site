@@ -33,7 +33,7 @@ EXPERIENCE: tuple[ExperienceEntry, ...] = (
     ExperienceEntry(
         role="Operations Manager",
         org="Schupan",
-        dates="Mar 2025 – Present",
+        dates="May 2025 – Present",
         location="Field-based · Wixom, MI",
         bullets=(
             "On-site representative for a portfolio of recycling and "
@@ -123,7 +123,7 @@ EDUCATION: tuple[EducationEntry, ...] = (
     EducationEntry(
         name="MS, Applied Artificial Intelligence",
         org="University of San Diego",
-        dates="Jan 2025 – Aug 2026",
+        dates="2026",
         detail=(
             "Capstone: Out of the Park — Predicting the Increase in Foot Traffic "
             "Caused by Live Events. Built and deployed on AWS a graph neural "
@@ -134,7 +134,7 @@ EDUCATION: tuple[EducationEntry, ...] = (
     EducationEntry(
         name="BS, Cybersecurity",
         org="Western Governors University",
-        dates="Dec 2020 – Nov 2022",
+        dates="2022",
     ),
 )
 
